@@ -4,7 +4,7 @@ Sends Codex session time and token usage to TimeSentry. The Claude Code plugin l
 
 ## Install
 
-Install it from this repo's Codex marketplace. You need GitHub access to `timesentry/ts-agent-plugin`.
+Install it from this repo's Codex marketplace.
 
 1. In the Codex desktop app, open **Plugins**, then select **Add > Add a marketplace**.
 2. Enter `timesentry/ts-agent-plugin` as the source and select **Add marketplace**. Leave the git ref and sparse paths empty.
