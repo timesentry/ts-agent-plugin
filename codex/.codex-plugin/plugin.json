@@ -1,7 +1,7 @@
 {
   "name": "timesentry-codex",
   "version": "0.1.0",
-  "description": "Sends Codex session time and token usage to TimeSentry. Install manually in the Codex desktop app, then trust the hooks with /hooks.",
+  "description": "Sends Codex session time and token usage to TimeSentry. Install from the timesentry/ts-agent-plugin marketplace, then trust the hooks.",
   "skills": "./skills/",
   "author": {
     "name": "TimeSentry",

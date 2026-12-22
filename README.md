@@ -2,7 +2,7 @@
 
 Tracks your Claude Code sessions as TimeSentry time. Each session is summarized on the TimeSentry backend and submitted as a time entry on the agent's books, with token usage priced at the model rates in force when the work was done.
 
-Works with Claude Code only. Codex and other agents are not supported yet.
+This page covers the Claude Code plugin. For Codex, see [codex/README.md](codex/README.md). Other agents are not supported yet.
 
 ## Install
 
@@ -75,3 +75,7 @@ python -m pytest tests -q
 ```
 
 See [CLAUDE.md](CLAUDE.md) for architecture notes.
+
+## License
+
+[MIT](LICENSE)
