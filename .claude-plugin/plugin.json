@@ -1,0 +1,13 @@
+{
+  "name": "timesentry",
+  "version": "1.0.0",
+  "description": "Automatic time tracking for AI coding agents. Every session is logged, summarized, and submitted as a time entry.",
+  "author": {
+    "name": "TimeSentry",
+    "url": "https://timesentry.ai"
+  },
+  "homepage": "https://timesentry.ai/docs/agent-tracking",
+  "repository": "https://github.com/timesentry/ts-agent-plugin",
+  "license": "MIT",
+  "keywords": ["time-tracking", "agent", "billing", "productivity"]
+}

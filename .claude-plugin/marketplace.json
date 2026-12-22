@@ -1,0 +1,28 @@
+{
+  "name": "timesentry",
+  "owner": {
+    "name": "TimeSentry",
+    "email": "support@timesentry.ai"
+  },
+  "metadata": {
+    "description": "TimeSentry agent time tracking for Claude Code",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "ts-agent-plugin",
+      "source": "./",
+      "description": "Automatic time tracking for AI coding agents. Every session is logged, summarized, and submitted as a time entry.",
+      "version": "1.0.0",
+      "author": {
+        "name": "TimeSentry",
+        "email": "support@timesentry.ai"
+      },
+      "homepage": "https://timesentry.ai/docs/agent-tracking",
+      "repository": "https://github.com/timesentry/ts-agent-plugin",
+      "license": "MIT",
+      "keywords": ["time-tracking", "agent", "billing", "productivity"],
+      "category": "productivity"
+    }
+  ]
+}

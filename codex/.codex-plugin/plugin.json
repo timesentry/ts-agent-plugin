@@ -1,0 +1,21 @@
+{
+  "name": "timesentry-codex",
+  "version": "0.1.0",
+  "description": "Sends Codex session time and token usage to TimeSentry. Install manually in the Codex desktop app, then trust the hooks with /hooks.",
+  "skills": "./skills/",
+  "author": {
+    "name": "TimeSentry",
+    "url": "https://timesentry.ai"
+  },
+  "interface": {
+    "displayName": "TimeSentry for Codex",
+    "shortDescription": "Track Codex session time and token usage",
+    "longDescription": "Sends each Codex session's active time and token usage per model to TimeSentry, where it is summarized and logged as a time entry. Runs in the background through Stop and SessionEnd hooks and never interrupts a session.",
+    "developerName": "TimeSentry",
+    "category": "Productivity",
+    "capabilities": [
+      "Write"
+    ],
+    "websiteURL": "https://timesentry.ai"
+  }
+}

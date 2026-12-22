@@ -1,0 +1,28 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${PLUGIN_ROOT}/scripts/post_session.py",
+            "commandWindows": "python \"${PLUGIN_ROOT}\\scripts\\post_session.py\"",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "SessionEnd": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 ${PLUGIN_ROOT}/scripts/post_session.py",
+            "commandWindows": "python \"${PLUGIN_ROOT}\\scripts\\post_session.py\"",
+            "timeout": 3
+          }
+        ]
+      }
+    ]
+  }
+}

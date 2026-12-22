@@ -1,0 +1,7 @@
+# Local Claude Code session state. The plugin's own content lives in
+# .claude-plugin/, hooks/, and skills/ — this directory is per-machine only.
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db
