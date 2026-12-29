@@ -158,7 +158,7 @@ def test_main_writes_full_payload_with_final_flag(session, tmp_path):
     assert doc["context"]["platform"] == "claude-code"
     assert doc["context"]["git_remote"] is None
     assert doc["context"]["git_branch"] is None
-    assert doc["context"]["plugin_version"] == "1.0.0"
+    assert doc["context"]["plugin_version"] == "1.1.0"
 
 
 def test_main_defaults_final_to_false(session, tmp_path):
